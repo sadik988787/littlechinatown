@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little China Town Bristol | Authentic Chinese Flavors</title>
+    <meta name="description" content="Welcome to Little China Town Bristol. Experience the authentic taste of China with our fresh ingredients and traditional recipes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <nav>
+                <div class="logo">LITTLE CHINA TOWN BRISTOL</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#booking">Book a Table</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#booking" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Little China Town Bristol</h1>
+                <p>Authentic Chinese Flavors in Bristol</p>
+                <div class="btn-group">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#booking" class="btn btn-outline">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Story</h2>
+                    <div class="underline"></div>
+                </div>
+                <p class="about-text">
+                    Little China Town Bristol is more than just a restaurant; it's a celebration of Chinese heritage and culinary excellence. Our chefs bring decades of experience and passion to every dish, ensuring that every bite is a journey through the traditional flavors of China. From our family to yours, we invite you to experience the warmth and taste of our authentic kitchen.
+                </p>
+
+                <!-- Why Choose Us -->
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-scroll feature-icon"></i>
+                        <h3>Traditional Recipes</h3>
+                        <p>Time-honored preparation methods passed down through generations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-leaf feature-icon"></i>
+                        <h3>Fresh Ingredients</h3>
+                        <p>We source the freshest local produce and authentic spices daily.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-smile feature-icon"></i>
+                        <h3>Friendly Service</h3>
+                        <p>Experience true hospitality in a warm and welcoming environment.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-couch feature-icon"></i>
+                        <h3>Comfortable Dining</h3>
+                        <p>Elegant interiors designed for a relaxing and premium dining experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Preview -->
+        <section id="gallery" style="background-color: white;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Gallery</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop" alt="Fresh Food"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1552611052-33e04de081de?q=80&w=800&auto=format&fit=crop" alt="Chinese Dish"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?q=80&w=800&auto=format&fit=crop" alt="Restaurant Interior"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=800&auto=format&fit=crop" alt="Dim Sum"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?q=80&w=800&auto=format&fit=crop" alt="Fine Dining"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1563245332-692305330379?q=80&w=800&auto=format&fit=crop" alt="Main Course"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Menu</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-category="starters">Starters</button>
+                    <button class="tab-btn" data-category="mains">Main Courses</button>
+                    <button class="tab-btn" data-category="noodles">Noodles & Rice</button>
+                    <button class="tab-btn" data-category="specials">Special Dishes</button>
+                    <button class="tab-btn" data-category="desserts">Desserts</button>
+                </div>
+
+                <div class="menu-grid" id="menu-items">
+                    <!-- Starters (Default) -->
+                    <div class="menu-item">
+                        <div class="menu-info">
+                            <h4>Spring Rolls (V)</h4>
+                            <p>Crispy vegetable filling served with sweet chili sauce.</p>
+                        </div>
+                        <div class="menu-price">£5.50</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-info">
+                            <h4>Dim Sum Selection</h4>
+                            <p>Hand-made chicken and prawn dumplings.</p>
+                        </div>
+                        <div class="menu-price">£7.95</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-info">
+                            <h4>Crispy Seaweed</h4>
+                            <p>Lightly fried and seasoned to perfection.</p>
+                        </div>
+                        <div class="menu-price">£4.20</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-info">
+                            <h4>Satay Chicken Skewers</h4>
+                            <p>Grilled with our homemade peanut sauce.</p>
+                        </div>
+                        <div class="menu-price">£6.50</div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#booking" class="btn btn-primary">Book a Table to See Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" style="background-color: white;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Reserve Your Table</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="booking-container">
+                    <div class="booking-info">
+                        <h3>Plan Your Visit</h3>
+                        <p>Joining us for a quick lunch or an elegant evening dinner? We recommend booking in advance to secure your preferred time.</p>
+                        <ul style="list-style: none; margin-top: 20px;">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-clock" style="color: var(--accent-gold);"></i> <strong>Lunch:</strong> 12:00 - 15:00</li>
+                            <li><i class="fas fa-clock" style="color: var(--accent-gold);"></i> <strong>Dinner:</strong> 17:30 - 22:30</li>
+                        </ul>
+                        <a href="https://wa.me/441170000000" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Book via WhatsApp</a>
+                    </div>
+                    <div class="booking-form">
+                        <form id="reservation-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="01234 567890">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email (Optional)</label>
+                                <input type="email" id="email" placeholder="email@example.com">
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                                <div class="form-group">
+                                    <label for="date">Date *</label>
+                                    <input type="date" id="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="time">Time *</label>
+                                    <input type="time" id="time" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests *</label>
+                                <select id="guests" required>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5+">5+ People</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; border: none; cursor: pointer;">Reserve Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="footer-grid">
+                    <div class="footer-item">
+                        <h3>Address</h3>
+                        <p>123 High Street<br>Bristol, BS1 1AB<br>United Kingdom</p>
+                    </div>
+                    <div class="footer-item">
+                        <h3>Contact Info</h3>
+                        <p>Phone: 0117 123 4567<br>Email: hello@littlechinatownbristol.com</p>
+                    </div>
+                    <div class="footer-item">
+                        <h3>Opening Hours</h3>
+                        <p>Mon - Sun: 12:00 PM - 11:00 PM</p>
+                    </div>
+                    <div class="footer-item">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d159231.5471946!2d-2.7303310375!3d51.4584218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48718c0c16b9b3ef%3A0xe5a3c89693992224!2sBristol!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 2026 Little China Town Bristol. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
